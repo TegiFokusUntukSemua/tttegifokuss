@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TegiFokus</title>
+
+    <link rel="icon" type="image/png" href="favicon.jpeg">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Background Blur -->
+    <div class="blob blob1"></div>
+    <div class="blob blob2"></div>
+
+    <!-- HERO -->
+    <section class="hero">
+
+        <div class="logo">
+            <h1>TegiFokus</h1>
+            <p class="tagline">
+                Healthy Drink • Healthy Mind
+            </p>
+        </div>
+
+        <h2>
+    Halo, Pejuang Masa Depan!
+</h2>
+
+<p class="deskripsi">
+    Di tengah padatnya aktivitas, banyak orang mengandalkan kopi atau minuman manis agar tetap terjaga. Padahal, konsumsi berlebihan dapat mengganggu kualitas tidur, meningkatkan tingkat stres dan kecemasan, serta memengaruhi kestabilan emosi.
+</p>
+
+<p class="deskripsi">
+    <strong>TegiFokus</strong> hadir sebagai alternatif minuman herbal yang tidak hanya menemani aktivitas belajar dan bekerja, tetapi juga didukung berbagai fitur digital untuk membantu menjaga fokus dan kesehatan mental.
+</p>
+
+        <p class="deskripsi">
+            Luangkan waktu sejenak untuk bernapas, menenangkan pikiran, lalu kembali menjalani aktivitas dengan lebih fokus.
+        </p>
+
+        <button onclick="mulaiWebsite()">
+            ✨ Mulai Sekarang
+        </button>
+
+    </section>
+
+    <!-- TENTANG -->
+    <section id="tentang">
+
+        <button class="back-btn"
+onclick="kembaliKeHero()">
+
+⬅ Kembali ke Beranda
+
+</button>
+
+        <h2>Tentang TegiFokus</h2>
+
+        <p>
+            TegiFokus merupakan minuman serbuk herbal berbahan dasar
+            <strong>tegining ganang</strong>,
+            <strong>pegagan</strong>,
+            dan
+            <strong>gula semut nira</strong>
+            sebagai alternatif minuman pendamping belajar maupun bekerja.
+        </p>
+
+        <p>
+            Kami percaya bahwa fokus tidak hanya berasal dari apa yang kita konsumsi,
+            tetapi juga dari bagaimana kita menjaga kesehatan pikiran,
+            mengatur waktu,
+            dan memberi ruang bagi diri untuk beristirahat.
+        </p>
+
+        <p>
+            Karena itu, setiap kemasan TegiFokus dilengkapi QR Code yang menghubungkanmu ke berbagai fitur digital pendamping untuk membantu menjaga fokus dan kesehatan mental.
+        </p>
+
+        <button onclick="bukaFitur()">
+            🚀 Jelajahi Fitur
+        </button>
+
+    </section>
+
+    <!-- FITUR -->
+    <section id="menu">
+
+        <button class="back-btn"
+onclick="kembaliKeTentang()">
+
+⬅ Kembali ke Tentang
+
+</button>
+
+    <h2>Ruang Fokus</h2>
+
+    <p class="subjudul">
+        Pilih fitur yang ingin kamu gunakan untuk menjaga fokus,
+        ketenangan, dan produktivitas.
+    </p>
+
+    <div class="grid">
+
+        <div class="card" onclick="bukaQuote()">
+            <h3>💬</h3>
+            <h4>Quote Penyemangat Harian</h4>
+            <p>Motivasi singkat untuk menemani perjalanan belajarmu.</p>
+        </div>
+
+        <div class="card" onclick="bukaAsesmen()">
+    <h3>❤️</h3>
+    <h4>Asesmen Tingkat Stres</h4>
+    <p>Refleksi diri sederhana hanya dalam satu menit.</p>
+</div>
+
+        <div class="card" onclick="bukaTips()">
+    <h3>💡</h3>
+            <h4>Tips Manajemen Stres</h4>
+            <p>Tips praktis yang dapat diterapkan setiap hari.</p>
+        </div>
+
+        <div class="card" onclick="bukaPomodoro()">
+    <h3>⏰</h3>
+    <h4>Pomodoro Timer</h4>
+    <p>Kelola waktu belajar dengan teknik Pomodoro.</p>
+</div>
+
+        <div class="card" onclick="bukaMusik()">
+    <h3>🎵</h3>
+            <h4>Musik Relaksasi</h4>
+            <p>Musik pendek untuk membantu pikiran lebih tenang.</p>
+        </div>
+
+        <div class="card" onclick="bukaMindfulness()">
+    <h3>🧘</h3>
+    <h4>Mindfulness</h4>
+    <p>Latihan pernapasan terpandu selama 2–3 menit.</p>
+</div>
+    </div>
+
+</section>
+
+<section id="pomodoro"
+style="display:none;">
+
+<button class="back-btn"
+onclick="kembaliKeMenu()">
+
+⬅ Kembali ke Ruang Fokus
+
+</button>
+
+<h2>⏰ Pomodoro Timer</h2>
+
+<div class="progress-circle">
+
+    <svg
+    viewBox="0 0 260 260"
+    width="100%"
+    height="100%"
+    style="overflow:visible;">
+        <circle
+            class="bg"
+            cx="130"
+            cy="130"
+            r="110">
+        </circle>
+
+        <circle
+            class="progress"
+            cx="130"
+            cy="130"
+            r="110">
+        </circle>
+
+    </svg>
+
+    <div class="timer-text">
+
+        <h1 id="waktu">25:00</h1>
+
+    </div>
+
+</div>
+
+<div class="tombol">
+
+<button onclick="mulaiTimer()">▶ Mulai</button>
+
+<button onclick="pauseTimer()">⏸ Pause</button>
+
+<button onclick="resetTimer()">🔄 Reset</button>
+
+</div>
+
+<p id="status">
+
+Siap untuk mulai belajar?
+
+</p>
+
+</section>
+
+<section id="quote" style="display:none;">
+
+<button class="back-btn" onclick="kembaliKeMenu()">
+⬅ Kembali ke Ruang Fokus
+</button>
+
+<h2>💬 Semangat Hari Ini</h2>
+
+<p class="subjudul">
+Bagaimana perasaanmu hari ini?
+Pilih salah satu kategori di bawah ini.
+</p>
+
+<div class="grid">
+
+<div class="card" onclick="tampilQuote('belajar')">
+<h3>📚</h3>
+<h4>Belajar</h4>
+</div>
+
+<div class="card" onclick="tampilQuote('skripsi')">
+<h3>🎓</h3>
+<h4>Skripsi</h4>
+</div>
+
+<div class="card" onclick="tampilQuote('lelah')">
+<h3>😴</h3>
+<h4>Lelah</h4>
+</div>
+
+<div class="card" onclick="tampilQuote('stres')">
+<h3>💚</h3>
+<h4>Stres</h4>
+</div>
+
+<div class="card" onclick="tampilQuote('semangat')">
+<h3>💪</h3>
+<h4>Semangat</h4>
+</div>
+
+<div class="card" onclick="tampilQuote('selflove')">
+<h3>🌿</h3>
+<h4>Self Love</h4>
+</div>
+
+</div>
+
+<div class="quote-box">
+
+<h3 id="judulQuote">
+
+✨ Pilih kategori terlebih dahulu
+
+</h3>
+
+<p id="quoteText">
+
+Quote akan muncul di sini.
+
+</p>
+
+<button onclick="quoteBaru()">
+
+🔄 Quote Baru
+
+</button>
+
+</div>
+
+</section>
+<section id="asesmen" style="display:none;">
+
+    <button class="back-btn" onclick="kembaliKeMenu()">
+        ⬅ Kembali ke Ruang Fokus
+    </button>
+
+    <h2>❤️ Asesmen Tingkat Stres</h2>
+
+    <p class="subjudul">
+        Luangkan waktu sekitar <b>1 menit</b> untuk menjawab pertanyaan berikut sesuai dengan kondisi yang benar-benar kamu rasakan selama <b>7 hari terakhir</b>.
+    </p>
+
+    <div class="progress-box">
+
+        <div class="progress-bar">
+            <div id="progress"></div>
+        </div>
+
+        <p id="nomorSoal">
+            Pertanyaan 1 dari 10
+        </p>
+
+    </div>
+
+    <div class="question-box">
+
+        <h3 id="pertanyaan"></h3>
+
+        <div class="pilihan">
+
+            <button onclick="jawab(0)">Tidak Pernah</button>
+
+            <button onclick="jawab(1)">Jarang</button>
+
+            <button onclick="jawab(2)">Kadang-kadang</button>
+
+            <button onclick="jawab(3)">Sering</button>
+
+            <button onclick="jawab(4)">Hampir Selalu</button>
+
+        </div>
+
+    </div>
+
+    </section>
+    <section id="mindfulness" style="display:none;">
+
+    <button class="back-btn" onclick="kembaliKeMenu()">
+        ⬅ Kembali ke Ruang Fokus
+    </button>
+
+    <h2>🧘 Mindfulness</h2>
+
+    <p id="teksMindfulness">
+        Mari kita tenangkan pikiran sejenak.
+    </p>
+
+    <h1 id="hitungan"></h1>
+
+    <button id="btnMulai" onclick="mulaiMindfulness()">
+    ▶ Mulai Latihan
+</button>
+
+</section>
+ <section id="musik" style="display:none;">
+
+    <button class="back-btn" onclick="kembaliKeMenu()">
+        ⬅ Kembali ke Ruang Fokus
+    </button>
+
+    <h2>🎵 Musik Relaksasi</h2>
+
+    <p class="subjudul">
+        Pilih suara yang paling membuatmu nyaman untuk belajar atau beristirahat.
+    </p>
+
+    <div class="now-playing" id="nowPlaying" style="display:none;">
+
+    <h3>🎶 Sedang Diputar</h3>
+
+    <h2 id="laguAktif"></h2>
+
+    <audio id="player" controls loop></audio>
+</div>
+
+    <div class="grid">
+
+    <div class="card" onclick="putarMusik('musik relaksasi/rain.mp3','🌧️ Rain')">
+        <h3>🌧️</h3>
+        <h4>Rain</h4>
+    </div>
+
+    <div class="card" onclick="putarMusik('musik relaksasi/rain2.mp3','🌦️ Rain 2')">
+        <h3>🌦️</h3>
+        <h4>Rain 2</h4>
+    </div>
+
+    <div class="card" onclick="putarMusik('musik relaksasi/ombak.mp3','🌊 Ombak')">
+        <h3>🌊</h3>
+        <h4>Ombak</h4>
+    </div>
+
+    <div class="card" onclick="putarMusik('musik relaksasi/kicauanBurung.mp3','🐦 Kicauan Burung')">
+        <h3>🐦</h3>
+        <h4>Kicauan Burung</h4>
+    </div>
+
+    <div class="card" onclick="putarMusik('musik relaksasi/suasanaAlam.mp3','🌿 Suasana Alam')">
+        <h3>🌿</h3>
+        <h4>Suasana Alam</h4>
+    </div>
+
+    <div class="card" onclick="putarMusik('musik relaksasi/ApiUnggun.mp3','🔥 Api Unggun')">
+        <h3>🔥</h3>
+        <h4>Api Unggun</h4>
+    </div>
+
+    <div class="card" onclick="putarMusik('musik relaksasi/relax.mp3','😌 Relax')">
+        <h3>😌</h3>
+        <h4>Relax</h4>
+    </div>
+
+</div>
+
+</section>
+<section id="tips" style="display:none;">
+
+    <button class="back-btn" onclick="kembaliKeMenu()">
+        ⬅ Kembali ke Ruang Fokus
+    </button>
+
+    <h2>💡 Tips Manajemen Stres</h2>
+
+    <p class="subjudul">
+        Stres merupakan hal yang wajar dialami oleh setiap orang. Namun, dengan langkah-langkah sederhana, kamu dapat mengelola stres agar tidak mengganggu kesehatan maupun aktivitas sehari-hari.
+    </p>
+
+    <div class="tips-container">
+
+        <div class="tips-card">
+            <h3>😴 Tidur yang Cukup</h3>
+            <p>
+                Tidur selama 7–9 jam setiap malam membantu tubuh dan otak memulihkan energi setelah beraktivitas. Kurang tidur dapat menyebabkan sulit berkonsentrasi, mudah lelah, dan meningkatkan tingkat stres. Cobalah tidur pada jam yang sama setiap hari agar kualitas tidur menjadi lebih baik.
+            </p>
+        </div>
+
+        <div class="tips-card">
+            <h3>🌬 Latihan Pernapasan</h3>
+            <p>
+                Ketika merasa cemas atau kewalahan, berhentilah sejenak dan tarik napas perlahan. Tahan beberapa detik kemudian hembuskan secara perlahan. Lakukan selama 3–5 menit untuk membantu menenangkan pikiran dan membuat tubuh menjadi lebih rileks.
+            </p>
+        </div>
+
+        <div class="tips-card">
+            <h3>🚶 Bergerak dan Berolahraga Ringan</h3>
+            <p>
+                Aktivitas fisik ringan seperti berjalan kaki, peregangan, atau bersepeda dapat membantu tubuh melepaskan hormon endorfin yang meningkatkan suasana hati. Luangkan waktu sekitar 10–30 menit setiap hari untuk bergerak.
+            </p>
+        </div>
+
+        <div class="tips-card">
+            <h3>💧 Penuhi Kebutuhan Cairan Tubuh</h3>
+            <p>
+                Kekurangan cairan dapat menyebabkan tubuh mudah lelah dan sulit berkonsentrasi. Biasakan minum air putih yang cukup setiap hari agar tubuh tetap terhidrasi dan pikiran terasa lebih segar.
+            </p>
+        </div>
+
+        <div class="tips-card">
+            <h3>🍎 Konsumsi Makanan Bergizi</h3>
+            <p>
+                Makanan bergizi membantu menjaga kesehatan tubuh sekaligus memengaruhi suasana hati. Perbanyak konsumsi buah, sayur, protein, dan makanan seimbang agar energi tetap terjaga sepanjang hari.
+            </p>
+        </div>
+
+        <div class="tips-card">
+            <h3>📵 Batasi Penggunaan Gadget</h3>
+            <p>
+                Penggunaan gadget secara terus-menerus dapat membuat pikiran menjadi lelah. Luangkan waktu untuk beristirahat dari layar setiap 30–60 menit agar mata lebih nyaman dan konsentrasi tetap terjaga.
+            </p>
+        </div>
+
+        <div class="tips-card">
+            <h3>🗓 Atur Prioritas Aktivitas</h3>
+            <p>
+                Buat daftar pekerjaan berdasarkan tingkat kepentingannya. Menyelesaikan tugas satu per satu akan membantu mengurangi rasa kewalahan dan membuat pekerjaan terasa lebih teratur.
+            </p>
+        </div>
+
+        <div class="tips-card">
+            <h3>🤝 Jangan Ragu Mencari Dukungan</h3>
+            <p>
+                Ketika merasa memiliki beban pikiran yang berat, cobalah berbicara dengan keluarga, teman, atau orang yang dipercaya. Dukungan dari orang lain dapat membantu mengurangi tekanan emosional dan memberikan semangat baru.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+<audio id="alarm">
+    <source src="alarm.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+ 

@@ -1,0 +1,1077 @@
+body{
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+
+    background: linear-gradient(
+    to bottom,
+    #CFEFD6 0%,
+    #EAF9EE 25%,
+    #FFFFFF 50%,
+    #EAF9EE 75%,
+    #CFEFD6 100%
+);
+
+    color: #333;
+}
+
+.hero{
+
+    text-align:center;
+
+    padding:90px 30px;
+
+max-width:900px;
+
+margin:auto;
+
+}
+
+h1{
+
+    color:#3f7d48;
+
+    font-size:60px;
+
+font-weight:700;
+
+letter-spacing:1px;
+
+}
+
+.tagline{
+
+    color:#6a8f6b;
+
+    font-size:22px;
+
+font-weight:500;
+
+letter-spacing:2px;
+
+text-transform:uppercase;
+
+}
+
+h2{
+
+    margin-top:50px;
+
+    font-size:38px;
+
+}
+
+.deskripsi{
+
+    width:60%;
+
+    margin:auto;
+
+    line-height:32px;
+
+    font-size:20px;
+
+}
+
+button.back-btn{
+
+    display:block;
+
+    width:fit-content;
+
+    margin:0 auto 40px;
+
+    padding:14px 30px;
+
+    background:#fff !important;
+
+    color:#2E7D32 !important;
+
+    border:3px solid #2E7D32 !important;
+
+    border-radius:50px;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+    button{
+    margin-top:45px;
+    background:#2E7D32;
+    color:white;
+    border:none;
+    padding:18px 45px;
+    border-radius:40px;
+    font-size:18px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#256B2A;
+    transform:translateY(-3px) scale(1.05);
+}
+
+#menu{
+    display:none;
+    padding:80px 20px;
+}
+#menu h2{
+    text-align:center;
+    font-size:48px;
+    color:#2E7D32;
+    margin-bottom:15px;
+}
+
+.subjudul{
+    text-align:center;
+    max-width:700px;
+    margin:0 auto 50px auto;
+    font-size:20px;
+    line-height:32px;
+    color:#666;
+}
+.grid{
+    display:grid;
+    grid-template-columns:repeat(3,250px);
+    justify-content:center;
+    gap:35px;
+    max-width:900px;
+    margin:50px auto 0;
+}
+
+.card{
+    background:#fff;
+    border-radius:22px;
+    padding:30px 25px;
+    min-height:220px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+    cursor:pointer;
+
+    border-top:5px solid #4CAF50;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 18px 35px rgba(0,0,0,.15);
+}
+.card h3{
+    font-size:38px;
+    margin-bottom:15px;
+}
+
+.card h4{
+    font-size:22px;
+    color:#2E7D32;
+    margin-bottom:15px;
+}
+
+.card p{
+    color:#666;
+    line-height:28px;
+    font-size:16px;
+}
+
+.progress-circle{
+
+    position:relative;
+
+    width:260px;
+
+    height:260px;
+
+    margin:40px auto;
+
+}
+
+.progress-circle svg{
+
+    transform:rotate(-90deg);
+
+}
+
+.bg{
+
+    fill:none;
+
+    stroke:#d8eadb;
+
+    stroke-width:12;
+
+}
+
+.progress{
+
+    fill:none;
+
+    stroke:#2E7D32;
+
+    stroke-width:12;
+
+    stroke-linecap:round;
+
+    stroke-dasharray:691;
+
+    stroke-dashoffset:0;
+
+    transition:.8s linear;
+
+}
+
+.timer-text{
+
+    position:absolute;
+
+    top:50%;
+
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    text-align:center;
+
+}
+
+.timer-text h1{
+
+    font-size:55px;
+
+    color:#2E7D32;
+
+}
+
+/* ========================= */
+/* POMODORO */
+/* ========================= */
+
+#pomodoro{
+
+    display:none;
+
+    padding:80px 20px;
+
+    text-align:center;
+
+}
+
+#pomodoro h2{
+
+    color:#2E7D32;
+
+    font-size:45px;
+
+    margin-bottom:30px;
+
+}
+
+.timer{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin:30px auto;
+
+}
+
+.progress-circle{
+
+    position:relative;
+
+    width:260px;
+
+    height:260px;
+
+    margin:auto;
+
+}
+
+.progress-circle svg{
+
+    transform:rotate(-90deg);
+
+}
+
+.timer-text{
+
+    position:absolute;
+
+    top:50%;
+
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+}
+
+.timer-text h1{
+
+    margin:0;
+
+    font-size:55px;
+
+    color:#2E7D32;
+
+}
+
+.tombol{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    margin-top:40px;
+
+}
+
+#status{
+
+    margin-top:25px;
+
+    text-align:center;
+
+    font-size:18px;
+
+    color:#666;
+
+}
+/* ===========================
+   TOMBOL KEMBALI
+=========================== */
+
+.back-btn{
+
+    background:white;
+
+    color:#2E7D32;
+
+    border:2px solid #2E7D32;
+
+    padding:12px 25px;
+
+    border-radius:30px;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    margin-bottom:30px;
+
+    transition:.3s;
+
+}
+
+.back-btn:hover{
+
+    background:#2E7D32;
+
+    color:white;
+
+    transform:translateY(-3px);
+
+}
+/* ===========================
+SEMANGAT HARI INI
+=========================== */
+
+#quote{
+
+    display:none;
+
+    padding:80px 20px;
+
+}
+
+#quote h2{
+
+    text-align:center;
+
+    font-size:42px;
+
+    color:#2E7D32;
+
+    margin-bottom:15px;
+
+}
+
+.quote-box{
+
+    max-width:800px;
+
+    margin:50px auto;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:30px;
+
+    text-align:center;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+}
+
+#judulQuote{
+
+    color:#2E7D32;
+
+    font-size:30px;
+
+    margin-bottom:20px;
+
+}
+
+#quoteText{
+
+    font-size:24px;
+
+    line-height:42px;
+
+    color:#555;
+
+    margin-bottom:35px;
+
+    font-style:italic;
+
+}
+
+#quote button{
+
+    background:#43A047;
+
+    color:white;
+
+    border:none;
+
+    padding:15px 35px;
+
+    border-radius:40px;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#quote button:hover{
+
+    background:#2E7D32;
+
+    transform:translateY(-3px);
+
+}
+
+    .back-btn{
+
+    display:block;
+
+    width:fit-content;
+
+    margin:0 auto 40px;
+
+    padding:14px 30px;
+
+    background:#fff;
+
+    color:#2E7D32;
+
+    border:3px solid #2E7D32;
+
+    border-radius:50px;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.back-btn:hover{
+
+    background:#2E7D32;
+
+    color:#fff;
+
+    transform:translateY(-3px);
+
+    box-shadow:0 10px 25px rgba(46,125,50,.25);
+
+}
+
+/* Animasi Quote */
+
+.quote-box{
+
+    opacity:0;
+
+    transform:translateY(40px);
+
+    transition:.6s;
+
+}
+
+.quote-box.muncul{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+#quote{
+
+    display:none;
+
+    min-height:100vh;
+
+    padding:60px 8%;
+
+    background:#ffffff;
+
+    text-align:center;
+
+}
+
+#quote .back-btn{
+
+    margin:0 auto 40px;
+
+}
+#quote{
+
+    background:#ffffff !important;
+
+}
+/* =========================
+   ASESMEN STRES
+========================= */
+
+#asesmen{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+    min-height:100vh;
+    padding:80px 20px;
+}
+
+.progress-box{
+    width:100%;
+    max-width:600px;
+    margin:30px auto;
+}
+
+.progress-bar{
+    width:100%;
+    height:12px;
+    background:#e6e6e6;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.progress-box{
+    pointer-events: none;
+}
+
+#progress{
+    width:10%;
+    height:100%;
+    background:#4CAF50;
+    border-radius:20px;
+    transition:.4s;
+}
+
+#nomorSoal{
+    margin-top:10px;
+    color:#666;
+    font-weight:500;
+}
+
+.question-box{
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 25px;
+    text-align: center;
+}
+
+#pertanyaan{
+    margin: 0;
+    line-height: 1.8;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.pilihan{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.pilihan button{
+    width:100%;
+}
+.question-box{
+    position: relative;
+    z-index: 2;
+}
+
+.pilihan{
+    position: relative;
+    z-index: 3;
+}
+
+.pilihan button{
+    position: relative;
+    z-index: 4;
+    width: 100%;
+    margin: 12px 0;
+}
+/* ===========================
+   HALAMAN TENTANG
+=========================== */
+
+#tentang{
+    text-align: center;
+    padding: 80px 20px;
+}
+
+#tentang h2{
+    font-size: 42px;
+    margin-bottom: 30px;
+}
+
+#tentang p{
+    max-width: 800px;
+    margin: 20px auto;
+    line-height: 1.8;
+    font-size: 18px;
+}
+
+#tentang button{
+    display: block;
+    margin: 40px auto 0;
+}
+/* ===========================
+   MINDFULNESS
+=========================== */
+
+#mindfulness{
+
+    display:none;
+
+    text-align:center;
+
+    padding:80px 20px;
+
+}
+
+#mindfulness h2{
+
+    font-size:40px;
+
+    margin-bottom:20px;
+
+}
+
+#mindfulness p{
+
+    font-size:20px;
+
+    max-width:700px;
+
+    margin:auto;
+
+    line-height:1.8;
+
+}
+
+#hitungan{
+
+    font-size:90px;
+
+    color:#2e7d32;
+
+    margin:40px 0;
+
+}
+
+#btnMulai{
+
+    margin-top:20px;
+
+}
+#mindfulness{
+
+    display:none;
+
+    text-align:center;
+
+    padding:60px 20px;
+
+}
+
+#mindfulness h2{
+
+    margin-bottom:20px;
+
+}
+
+#mindfulness p{
+
+    max-width:700px;
+
+    margin:0 auto;
+
+    line-height:1.8;
+
+}
+
+#hitungan{
+
+    font-size:80px;
+
+    margin:30px 0;
+
+    font-weight:bold;
+
+    color:#2e7d32;
+
+}
+
+#btnMulai{
+
+    display:inline-block;
+
+    margin-top:20px;
+
+}
+/* ===========================
+   MUSIK RELAKSASI
+=========================== */
+
+#musik{
+
+    display:none;
+
+    padding:80px 20px;
+
+    text-align:center;
+
+}
+
+.now-playing{
+
+    max-width:650px;
+
+    margin:50px auto;
+
+    background:white;
+
+    border-radius:25px;
+
+    padding:35px;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.08);
+
+}
+
+.now-playing h3{
+
+    color:#2E7D32;
+
+    margin-bottom:15px;
+
+}
+
+#laguAktif{
+
+    margin-bottom:20px;
+
+    color:#444;
+
+}
+
+#player{
+
+    width:100%;
+
+}
+/* ===========================
+   TIPS MANAJEMEN STRES
+=========================== */
+
+#tips{
+
+    display:none;
+
+    padding:80px 20px;
+
+    text-align:center;
+
+}
+
+#tips h2{
+
+    color:#2E7D32;
+
+    font-size:42px;
+
+    margin-bottom:20px;
+
+}
+
+.tips-container{
+
+    max-width:1100px;
+
+    margin:50px auto;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+    gap:30px;
+
+}
+
+.tips-card{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:22px;
+
+    text-align:left;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+    border-top:6px solid #4CAF50;
+
+}
+
+.tips-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 18px 35px rgba(0,0,0,.15);
+
+}
+
+.tips-card h3{
+
+    color:#2E7D32;
+
+    margin-bottom:15px;
+
+}
+
+.tips-card p{
+
+    line-height:1.9;
+
+    color:#555;
+
+    text-align:justify;
+
+}
+/* ======================================
+   RESPONSIVE MOBILE
+====================================== */
+
+@media screen and (max-width:768px){
+
+    body{
+        overflow-x:hidden;
+    }
+
+    /* Hero */
+    .hero{
+        padding:60px 20px;
+    }
+
+    h1{
+        font-size:38px;
+        line-height:1.2;
+    }
+
+    .tagline{
+        font-size:16px;
+        letter-spacing:1px;
+    }
+
+    .deskripsi{
+        width:100%;
+        font-size:17px;
+        line-height:1.8;
+    }
+
+    h2{
+        font-size:30px !important;
+    }
+
+    .subjudul{
+        width:100%;
+        font-size:16px;
+        line-height:1.8;
+        padding:0 10px;
+    }
+
+    /* Semua grid jadi 1 kolom */
+    .grid,
+    .tips-container{
+
+        grid-template-columns:1fr;
+        max-width:100%;
+        gap:20px;
+
+    }
+
+    /* Card */
+    .card,
+    .tips-card{
+
+        width:auto;
+        padding:25px;
+
+    }
+
+    .card h3{
+        font-size:32px;
+    }
+
+    .card h4{
+        font-size:20px;
+    }
+
+    /* Pomodoro */
+    .progress-circle{
+    width:260px;
+    height:260px;
+    margin:20px auto;
+}
+
+.progress-circle svg{
+    width:100%;
+    height:100%;
+}
+    .timer-text h1{
+
+        font-size:42px;
+
+    }
+
+    .tombol{
+
+        flex-direction:column;
+        gap:15px;
+
+    }
+
+    .tombol button{
+
+        width:100%;
+
+    }
+
+    /* Quote */
+    .quote-box{
+
+        padding:25px;
+
+    }
+
+    #quoteText{
+
+        font-size:20px;
+        line-height:1.7;
+
+    }
+
+    /* Asesmen */
+    .question-box{
+
+        padding:25px;
+
+    }
+
+    #pertanyaan{
+
+        font-size:22px;
+
+    }
+
+    /* Mindfulness */
+    #hitungan{
+
+        font-size:60px;
+
+    }
+
+    /* Musik */
+    .now-playing{
+
+        padding:25px;
+
+    }
+
+    #player{
+
+        width:100%;
+
+    }
+
+    /* Tombol */
+    button{
+
+        width:100%;
+
+        padding:16px;
+
+        font-size:16px;
+
+    }
+
+    .back-btn{
+
+        width:auto;
+
+    }
+
+    img{
+
+        max-width:100%;
+        height:auto;
+
+    }
+
+}
